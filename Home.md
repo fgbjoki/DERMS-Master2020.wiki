@@ -4,6 +4,8 @@
    * Jovan Davidović E17/2020
    * Stefan Stipanović E13/2020
 
+Model: [Model](https://drive.google.com/file/d/1hmtBYeTvwv7Iq379zCuFkQIW1czgDnsv/view?usp=sharing)
+
 Scada protocol: [Modbus](https://unsacrs-my.sharepoint.com/personal/stefanruvceski_uns_ac_rs/Documents/Microsoft%20Teams%20Chat%20Files/Modbus.pdf) 
 
 Specification: [Specification](https://drive.google.com/file/d/1aCDGb6QGT_O5CvhzAou6fQwCa3DZ70Ul/view?usp=sharing)
