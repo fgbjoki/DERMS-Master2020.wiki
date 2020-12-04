@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1v3J0Q_dB_MmTD_zSlPPhg3ViKwPT2-PY/view?usp=sharing)
+![Architecture_img](https://drive.google.com/file/d/1v3J0Q_dB_MmTD_zSlPPhg3ViKwPT2-PY/view?usp=sharing)
