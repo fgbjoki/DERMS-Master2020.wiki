@@ -14,3 +14,5 @@ Weather API: [API](https://www.weatherapi.com/my/)
 
 Architecture: [EAP](https://drive.google.com/file/d/1v3J0Q_dB_MmTD_zSlPPhg3ViKwPT2-PY/view?usp=sharing)
 
+Schema: [Schema](https://viewer.diagrams.net/?target=blank&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Scheme.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1pBj6zVBBFd72lPG7y3PsDTUa6_0wLOy0%26export%3Ddownload)
+
