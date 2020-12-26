@@ -6,7 +6,7 @@
 
 Model: [Model](https://drive.google.com/file/d/1hmtBYeTvwv7Iq379zCuFkQIW1czgDnsv/view?usp=sharing)
 
-Scada protocol: [Modbus](https://unsacrs-my.sharepoint.com/personal/stefanruvceski_uns_ac_rs/Documents/Microsoft%20Teams%20Chat%20Files/Modbus.pdf) 
+Scada protocol: [Modbus](http://www.esi.ftn.uns.ac.rs/images/predmeti/SwKO/vezbe/2019/Modbus.pdf) 
 
 Specification: [Specification](https://drive.google.com/file/d/1aCDGb6QGT_O5CvhzAou6fQwCa3DZ70Ul/view?usp=sharing)
 
