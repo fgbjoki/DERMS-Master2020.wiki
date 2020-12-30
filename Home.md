@@ -6,7 +6,7 @@
 
 Model: [Model](https://drive.google.com/file/d/1hmtBYeTvwv7Iq379zCuFkQIW1czgDnsv/view?usp=sharing)
 
-Scada protocol: [Modbus](https://www.modbus.org/docs/Modbus_Messaging_Implementation_Guide_V1_0b.pdf) 
+Scada protocol: [Modbus](https://modbus.org/docs/PI_MBUS_300.pdf) 
 
 Specification: [Specification](https://drive.google.com/file/d/1aCDGb6QGT_O5CvhzAou6fQwCa3DZ70Ul/view?usp=sharing)
 
