@@ -1,8 +1,8 @@
 # **Members**
-   * Aleksandar Jovanov E5 20/2020
-   * Dunja Bursać E5 15/2020
-   * Jovan Davidović E5 17/2020
-   * Stefan Stipanović E5 13/2020
+   * Aleksandar Jovanov, E5 20/2020
+   * Dunja Bursać, E5 15/2020
+   * Jovan Davidović, E5 17/2020
+   * Stefan Stipanović, E5 13/2020
 
 Model: [Model](https://drive.google.com/file/d/1hmtBYeTvwv7Iq379zCuFkQIW1czgDnsv/view?usp=sharing)
 
