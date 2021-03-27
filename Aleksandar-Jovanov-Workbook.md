@@ -21,3 +21,4 @@ TODO
 ### Odrzavanje i kontrola kvaliteta softvera u infrastrukturnim sistemima
 * Kreairanje grafova (topology i schema) na CE
 * Implementacija WeatherAPI-a
+* Šematski prikaz mreže na UI
