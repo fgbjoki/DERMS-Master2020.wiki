@@ -5,6 +5,8 @@
 * Prikaz Analongih tačaka (UIAdapter, UIClient)
 * Implementacija komandnog prozora za Analogne signale
 * Komandovanje remote point-ima (NDS)
+* Simulacija trošenja baterije na simulatoru
+* Intergracija simulatora sa Weahter API
 
 ### Arhitektura sistema za upravljanje pametnim mrezama
 * Implementacija TransactionManager-a
