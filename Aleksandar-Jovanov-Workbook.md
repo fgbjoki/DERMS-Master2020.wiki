@@ -4,6 +4,7 @@
 * Implementacija Modbus-Write komandi (WriteSingleCoil, WriteSingleRegister) na FieldProcessor-u
 * Prikaz Analongih tačaka (UIAdapter, UIClient)
 * Implementacija komandnog prozora za Analogne signale
+* Komandovanje remote point-ima (NDS)
 
 ### Arhitektura sistema za upravljanje pametnim mrezama
 * Implementacija TransactionManager-a
@@ -22,3 +23,4 @@ TODO
 * Kreairanje grafova (topology i schema) na CE
 * Implementacija WeatherAPI-a
 * Šematski prikaz mreže na UI
+* Validacija diskretnih komandi (izbegavanje petlje u mreži)
