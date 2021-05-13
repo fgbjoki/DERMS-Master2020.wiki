@@ -26,3 +26,4 @@ TODO
 * Implementacija WeatherAPI-a
 * Šematski prikaz mreže na UI
 * Validacija diskretnih komandi (izbegavanje petlje u mreži)
+* Upravljanje Energy Storage-om (UI, CE)
