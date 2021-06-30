@@ -19,7 +19,8 @@
 TODO
 
 ### Napredni infrastrukturni sistemi
-TODO
+* Upravljanje DERGroup-a postavljanjem globalnog setpoint-a
+* Genetski algoritam
 
 ### Odrzavanje i kontrola kvaliteta softvera u infrastrukturnim sistemima
 * Kreairanje grafova (topology i schema) na CE
