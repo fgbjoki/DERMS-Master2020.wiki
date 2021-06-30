@@ -16,7 +16,7 @@
 * Implementacija CIMAdaptera
 
 ### Cloud racunarstvo u infrastrukturnim sistemima
-TODO
+* NMS
 
 ### Napredni infrastrukturni sistemi
 * Upravljanje DERGroup-a postavljanjem globalnog setpoint-a
